@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="copyright" content="© مدرسة شمس الوطن. جميع الحقوق محفوظة.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدرسة شمس الوطن | Shams Alwatan School</title>
+<meta name="description" content="مدرسة شمس الوطن — مؤسسة تعليمية خاصة في طرابلس، ليبيا، تأسست سنة 2015، من رياض الأطفال حتى الشهادة الثانوية.">
+<meta name="theme-color" content="#12296b">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@900&family=Archivo+Black&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12296b;--navy2:#1a3f99;--gold:#e0a21b;--gold2:#f6c445;--red:#d9342b;--green:#4fa82d;--sky:#1e74d6;--violet:#8a3fa8;--ink:#1d2433;--muted:#5f6878;--line:#e2e6f0;--paper:#f7f8fc;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16.5px/1.85 "IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
+h1,h2,h3{font-family:Amiri,"IBM Plex Sans Arabic",serif;font-weight:700;line-height:1.3;color:var(--navy)}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+.w{width:min(1180px,90%);margin-inline:auto}
+.n{direction:ltr;unicode-bidi:isolate}
+html[lang=ar] [lang=en],html[lang=en] [lang=ar]{display:none!important}
+.ribbon{height:4px;background:linear-gradient(90deg,var(--red) 0 20%,var(--gold2) 20% 40%,var(--green) 40% 60%,var(--sky) 60% 80%,var(--violet) 80%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#lp{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:rgba(10,26,70,.86);backdrop-filter:blur(6px);padding:20px}
+#lp.on{display:grid}
+#lp .bx{background:#fff;max-width:440px;width:100%;padding:36px 30px 30px;text-align:center;border-top:4px solid var(--gold)}
+#lp img{width:150px;height:auto;margin:0 auto 14px}
+#lp h2{font-size:22px;margin-bottom:2px}
+#lp p{color:var(--muted);font-size:15px;margin-bottom:22px}
+#lp .bt{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#lp button{min-height:52px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 17px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+#lp button:first-child{background:var(--navy);color:#fff}
+#lp button:hover{border-color:var(--gold);background:var(--gold);color:#fff}
+</style>
+<div id="lp" role="dialog" aria-modal="true" aria-label="Choose language">
+  <div class="bx">
+    <img src="img/logo.webp" alt="Shams Alwatan School">
+    <h2 style="font-family:Amiri,serif">مدرسة شمس الوطن</h2>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-weight:600">Shams Alwatan School</h2>
+    <p>اختر اللغة · Choose your language</p>
+    <div class="bt"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div>
+  </div>
+</div>
+
+<style>
+.top{background:var(--navy);color:#c9d2e3;font-size:13.5px}
+.top .w{display:flex;justify-content:space-between;align-items:center;gap:12px;height:38px}
+.top .info{display:flex;gap:22px;flex-wrap:wrap}
+.soc{display:flex;gap:6px;margin-inline-start:auto}.soc a{width:30px;height:30px;display:grid;place-items:center;color:var(--gold2);border:1px solid rgba(246,196,69,.35)}.soc a:hover{background:rgba(246,196,69,.15)}
+.lang{background:none;border:1px solid rgba(246,196,69,.55);color:var(--gold2);font:inherit;font-size:13px;padding:3px 14px;border-radius:2px;cursor:pointer;min-height:28px}
+.lang:hover{background:rgba(246,196,69,.12)}
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:56px;width:auto}
+.brand .t{border-inline-start:1px solid var(--line);padding-inline-start:14px;line-height:1.3}
+.brand b{display:block;font-family:Amiri,serif;font-size:21px;color:var(--navy)}
+.brand small{font-family:"Cormorant Garamond",serif;font-size:14px;letter-spacing:1.5px;color:var(--gold)}
+nav{display:flex;gap:2px}
+nav a{padding:8px 13px;font-size:15px;color:var(--ink);border-bottom:2px solid transparent}
+nav a:hover{color:var(--navy);border-color:var(--gold)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:20px;color:var(--navy)}
+@media(max-width:960px){
+ .top .info span:nth-child(n+2){display:none}
+ .burger{display:block}
+ nav{position:absolute;top:82px;inset-inline:0;background:#fff;flex-direction:column;padding:8px 5%;border-bottom:1px solid var(--line);display:none}
+ nav.open{display:flex}nav a{padding:13px 4px;border-bottom:1px solid var(--line)}
+ .brand img{height:46px}.brand b{font-size:18px}
+}
+</style>
+<div class="top"><div class="w">
+  <div class="info">
+    <span><span lang="ar">طرابلس — ليبيا</span><span lang="en">Tripoli — Libya</span></span>
+    <span class="n">+218 91-1251525</span>
+    <span>alwatanschoolshams@gmail.com</span>
+  </div>
+  <div class="soc"><a href="https://www.facebook.com/profile.php?id=100066580899613" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></svg></a><a href="https://www.tiktok.com/@shams_alwatan_school" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a></div>
+  <button class="lang" id="lang" type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+</div></div>
+<header><div class="w">
+  <a href="#home" class="brand">
+    <img src="img/logo.webp" alt="Shams Alwatan School logo" width="75" height="56">
+    <div class="t"><b><span lang="ar">مدرسة شمس الوطن</span><span lang="en">Shams Alwatan School</span></b><small>EST. 2015 · TRIPOLI</small></div>
+  </a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#about"><span lang="ar">عن المدرسة</span><span lang="en">About</span></a>
+    <a href="#academics"><span lang="ar">المراحل الدراسية</span><span lang="en">Academics</span></a>
+    <a href="#achievements"><span lang="ar">إنجازاتنا</span><span lang="en">Achievements</span></a>
+    <a href="#tour"><span lang="ar">الزيارة الافتراضية</span><span lang="en">Virtual tour</span></a>
+    <a href="#partners"><span lang="ar">الشراكات</span><span lang="en">Partnerships</span></a>
+    <a href="#contact"><span lang="ar">التواصل الرسمي</span><span lang="en">Contact</span></a>
+  </nav>
+</div><div class="ribbon"></div></header>
+
+<main id="home">
+<style>
+.hero{background:linear-gradient(to left,rgba(18,41,107,.8) 0%,rgba(18,41,107,.6) 45%,rgba(18,41,107,.2) 100%),url(img/hero-banner.jpg) center/cover;color:#fff;position:relative;overflow:hidden}
+html[dir=ltr] .hero{background:linear-gradient(to right,rgba(18,41,107,.8) 0%,rgba(18,41,107,.6) 45%,rgba(18,41,107,.2) 100%),url(img/hero-banner.jpg) center/cover}
+@media(max-width:860px){.hero,html[dir=ltr] .hero{background:linear-gradient(rgba(18,41,107,.86),rgba(18,41,107,.72) 55%,rgba(18,41,107,.45)),url(img/hero-banner-m.jpg) center/cover}}
+.hero:after{display:none;content:"";position:absolute;inset-block:0;inset-inline-end:-8%;width:46%;background:repeating-linear-gradient(135deg,rgba(246,196,69,.07) 0 1px,transparent 1px 22px);clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
+.hero .w{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;padding:96px 0 104px}
+.kick{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:14.5px}
+.kick:before{content:"";width:46px;height:1px;background:var(--gold2)}
+.hero h1,.hero p,.hero .kick{text-shadow:0 2px 12px rgba(6,16,50,.7)}
+.hero h1{color:#fff;font-size:clamp(36px,5vw,60px);margin:16px 0 18px;line-height:1.2}
+.hero p{font-size:clamp(16.5px,1.6vw,19px);color:#d5dcea;max-width:600px;font-weight:300}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font-size:15.5px;font-weight:500;border-radius:2px;transition:background .2s,color .2s}
+.b.g{background:var(--gold);color:#fff}.b.g:hover{background:#c78c0f}
+.b.o{border:1px solid rgba(255,255,255,.45);color:#fff}.b.o:hover{background:rgba(255,255,255,.08)}
+.l3{justify-self:center;position:relative;width:min(380px,80vw);aspect-ratio:1.27}
+.l3glow{position:absolute;inset:-18% -12%;background:radial-gradient(closest-side,rgba(246,196,69,.42),rgba(246,196,69,.12) 55%,transparent);filter:blur(6px)}
+.l3s{position:absolute;inset:0;animation:l3sway 9s ease-in-out infinite;will-change:transform}
+.l3s.live{animation:none;transition:transform .25s ease-out}
+.l3 .ly{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;backface-visibility:hidden;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.l3 .lyf{filter:drop-shadow(1px 1px 0 #d39a17) drop-shadow(1px 1px 0 #bd8612) drop-shadow(1px 1px 0 #a6740f) drop-shadow(1px 1px 0 #8f630c) drop-shadow(1px 1px 0 #78520a) drop-shadow(2px 2px 0 #614208) drop-shadow(0 18px 22px rgba(0,0,0,.45))}
+.sheen{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(img/logo.webp) center/contain no-repeat;mask:url(img/logo.webp) center/contain no-repeat;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%) 0 0/250% 100%;animation:l3shine 6s ease-in-out infinite;mix-blend-mode:screen}
+.l3shadow{position:absolute;left:12%;right:12%;bottom:-16%;height:12%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);filter:blur(4px);animation:l3sh 9s ease-in-out infinite}
+@keyframes l3sway{0%,100%{transform:perspective(900px) rotateY(-20deg) rotateX(6deg) translateY(0)}50%{transform:perspective(900px) rotateY(20deg) rotateX(3deg) translateY(-12px)}}
+@keyframes l3shine{0%,100%{background-position:120% 0}50%{background-position:-20% 0}}
+@keyframes l3sh{0%,100%{transform:scaleX(1);opacity:.8}50%{transform:scaleX(.85);opacity:.55}}
+@media(max-width:860px){.l3{width:min(300px,78vw);margin-top:10px}}
+.crest{justify-self:center;background:#fff;padding:26px 30px;border-radius:2px;box-shadow:0 30px 60px rgba(0,0,0,.35);border-top:4px solid var(--gold);text-align:center}
+.crest img{width:230px;height:auto;margin:auto}
+.crest small{display:block;margin-top:10px;font-family:"Cormorant Garamond",serif;letter-spacing:2px;color:var(--gold);font-size:14px}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;padding:64px 0 72px;gap:36px}.crest img{width:180px}}
+</style>
+<section class="hero"><div class="w">
+  <div>
+    <div class="kick"><span lang="ar">مؤسسة تعليمية خاصة — منذ <span class="n">2015</span></span><span lang="en">Private educational institution — since 2015</span></div>
+    <h1><span lang="ar">تعليمٌ رصين يُعِدّ جيلاً يبني وطنه ويواكب عصره</span><span lang="en">Rigorous education for a generation that builds its nation</span></h1>
+    <p><span lang="ar">مدرسة شمس الوطن مؤسسة تعليمية خاصة في طرابلس، تقدّم تعليماً متكاملاً من رياض الأطفال حتى الشهادة الثانوية وفق المنهج الليبي الرسمي، ضمن منظومة جودة داخلية وشراكات أكاديمية محلية ودولية.</span><span lang="en">Shams Alwatan School is a private educational institution in Tripoli, Libya, offering an integrated programme from kindergarten to the secondary certificate under the official Libyan curriculum, supported by an internal quality system and local and international academic partnerships.</span></p>
+    <div class="acts">
+      <a class="b g" href="#contact"><span lang="ar">التواصل مع الإدارة</span><span lang="en">Contact administration</span></a>
+      <a class="b o" href="#partners"><span lang="ar">الشراكات والبرامج الدولية</span><span lang="en">Partnerships &amp; programmes</span></a>
+    </div>
+  </div>
+  <div class="l3" id="l3" aria-label="Shams Alwatan School logo">
+    <div class="l3glow"></div>
+    <div class="l3s" id="l3s"><img src="img/logo.webp" alt="Shams Alwatan School logo" class="ly lyf"><div class="sheen"></div></div>
+    <div class="l3shadow"></div>
+  </div>
+</div></section>
+
+<style>
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:34px 20px;text-align:center;border-inline-start:1px solid var(--line)}
+.fact:first-child{border-inline-start:0}
+.fact b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;font-weight:600;color:var(--navy);line-height:1.1}
+.fact span{color:var(--muted);font-size:14.5px}
+@media(max-width:720px){.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-inline-start:0}.fact{border-top:1px solid var(--line)}.fact b{font-size:36px}}
+</style>
+<section class="facts"><div class="w">
+  <div class="fact"><b class="n">2015</b><span lang="ar">سنة التأسيس</span><span lang="en">Year founded</span></div>
+  <div class="fact"><b class="n">1,000+</b><span lang="ar">طالب وطالبة</span><span lang="en">Students enrolled</span></div>
+  <div class="fact"><b class="n">4</b><span lang="ar">مراحل تعليمية</span><span lang="en">Educational stages</span></div>
+  <div class="fact"><b class="n">2</b><span lang="ar">مبنيان دراسيان</span><span lang="en">Campus buildings</span></div>
+</div></section>
+
+
+<style>
+.nm{background:#fff;padding:70px 0 60px;text-align:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.nm .pre{font-family:"Archivo Black",sans-serif;letter-spacing:-1px;color:var(--navy);font-size:clamp(30px,5.4vw,66px);line-height:1}
+.nm .big{display:block;font-family:"Archivo Black",sans-serif;font-size:clamp(32px,9vw,140px);line-height:1.05;letter-spacing:-2px;white-space:nowrap;
+ background:url(img/name-collage.jpg) 0 50%/auto 100% repeat-x;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+ animation:nmpan 40s linear infinite;padding:0 2%}
+@keyframes nmpan{to{background-position:-2400px 50%}}
+.nm .tag{margin-top:18px;font-family:Cairo,sans-serif;font-weight:900;font-size:clamp(20px,2.6vw,32px);color:#6b7280;line-height:1.4}
+.nm .tag em{display:block;font-style:normal;color:var(--gold)}
+html[lang=en] .nm .tag{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:600}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.nm .big{color:var(--navy);-webkit-text-fill-color:var(--navy);background:none}}
+</style>
+<section class="nm" aria-label="Shams Alwatan School">
+  <div class="pre" dir="ltr">Welcome to</div>
+  <span class="big" dir="ltr">SHAMS ALWATAN</span>
+  <p class="tag"><span lang="ar">حين يكون هدفنا بناء جيلٍ مبدع،<em>يرى العالم أثره.</em></span><span lang="en">When our goal is to build a creative generation,<em>the world sees the difference.</em></span></p>
+</section>
+<style>
+.sec{padding:96px 0}
+.sh{max-width:720px;margin-bottom:48px}
+.sh .k{color:var(--gold);font-size:14px;font-weight:500;display:flex;align-items:center;gap:10px}
+.sh .k:before{content:"";width:30px;height:1px;background:var(--gold)}
+.sh h2{font-size:clamp(30px,3.4vw,42px);margin:10px 0 12px}
+.sh p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about p{color:#3c4556;margin-bottom:16px}
+.vbox{background:var(--navy);color:#fff;padding:40px 38px;border-inline-start:4px solid var(--gold)}
+.vbox h3{color:var(--gold2);font-size:20px;margin-bottom:10px}
+.vbox q{display:block;font-family:Amiri,serif;font-size:clamp(21px,2.2vw,26px);line-height:1.7;margin-bottom:28px;quotes:none}
+html[lang=en] .vbox q{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.3vw,28px)}
+.vals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid rgba(246,196,69,.35)}
+.vals span{padding:14px 4px 0;text-align:center;font-size:14.5px;color:#e3e9f7}
+@media(max-width:900px){.about{grid-template-columns:1fr}.vals{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="sec" id="about"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">عن المدرسة</span><span lang="en">About the school</span></div>
+    <h2><span lang="ar">نبذة مؤسسية</span><span lang="en">Institutional profile</span></h2></div>
+  <div class="about">
+    <div>
+      <p lang="ar">تأسست مدرسة شمس الوطن سنة <span class="n">2015</span> في منطقة عين زارة — السدرة بمدينة طرابلس، وتضم اليوم أكثر من ألف طالب وطالبة موزّعين على مبنيين دراسيين متجاورين: مبنى لرياض الأطفال والمرحلة الابتدائية، ومبنى للمرحلتين الإعدادية والثانوية.</p>
+      <p lang="ar">تلتزم المدرسة بتدريس المنهج الليبي الرسمي في جميع المواد، مع برامج داعمة في اللغة الإنجليزية والتقنية والعلوم، وتعتمد فصولاً منفصلة للبنين والبنات في المرحلتين الإعدادية والثانوية، ولكل مبنى كادره التعليمي وأخصائياته الاجتماعيات.</p>
+      <p lang="ar">تُسهم المدرسة في خدمة مجتمعها المحلي من خلال برامج العمل الخيري والمبادرات المجتمعية.</p>
+      <p lang="en">Shams Alwatan School was founded in 2015 in Ain Zara (Al-Sidra), Tripoli. It now serves more than one thousand students across two adjacent buildings: one for kindergarten and primary education, and one for preparatory and secondary education.</p>
+      <p lang="en">The school teaches the official Libyan curriculum in all subjects, with supporting programmes in English, technology and science. Preparatory and secondary classes are separated for boys and girls, and each building has its own teaching staff and social workers.</p>
+      <p lang="en">The school also serves its local community through charitable programmes and community initiatives.</p>
+    </div>
+    <div class="vbox">
+      <h3><span lang="ar">رؤيتنا</span><span lang="en">Our vision</span></h3>
+      <q><span lang="ar">مدرسة رائدة تُشرق بالعلم والقيم، وتُعِدّ جيلاً مبدعاً يعتزّ بهويته، يبني وطنه ويواكب عصره.</span><span lang="en">A leading school that shines with knowledge and values, preparing a creative generation proud of its identity, building its nation and keeping pace with its time.</span></q>
+      <h3><span lang="ar">قيمنا</span><span lang="en">Our values</span></h3>
+      <div class="vals">
+        <span><span lang="ar">الإتقان</span><span lang="en">Excellence</span></span>
+        <span><span lang="ar">الأمانة</span><span lang="en">Integrity</span></span>
+        <span><span lang="ar">الاحترام</span><span lang="en">Respect</span></span>
+        <span><span lang="ar">الإبداع</span><span lang="en">Creativity</span></span>
+        <span><span lang="ar">الانتماء</span><span lang="en">Belonging</span></span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.acad{background:#fff;border-block:1px solid var(--line)}
+.stg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line)}
+.st{padding:34px 28px;border-inline-start:1px solid var(--line);position:relative}
+.st:first-child{border-inline-start:0}
+.st{border-top:3px solid var(--c)}.st:nth-child(1){--c:var(--red)}.st:nth-child(2){--c:var(--gold)}.st:nth-child(3){--c:var(--green)}.st:nth-child(4){--c:var(--violet)}.st .no{color:var(--c)!important}
+.st .no{font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--gold);letter-spacing:1px}
+.st h3{font-size:23px;margin:6px 0 10px}
+.st p{color:var(--muted);font-size:15px}
+.st .g{display:inline-block;margin-top:16px;font-size:13.5px;color:var(--navy);border-top:1px solid var(--gold);padding-top:8px}
+@media(max-width:900px){.stg{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(3){border-inline-start:0}.st:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.stg{grid-template-columns:1fr}.st{border-inline-start:0;border-top:1px solid var(--line)}.st:first-child{border-top:0}}
+</style>
+<section class="sec acad" id="academics"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">المراحل الدراسية</span><span lang="en">Academics</span></div>
+    <h2><span lang="ar">مسار تعليمي متكامل</span><span lang="en">An integrated academic pathway</span></h2>
+    <p><span lang="ar">من رياض الأطفال حتى الشهادة الثانوية، وفق المنهج الليبي المعتمد من وزارة التربية والتعليم.</span><span lang="en">From kindergarten to the secondary certificate, following the official Libyan national curriculum.</span></p></div>
+  <div class="stg">
+    <div class="st"><div class="no">I</div><h3><span lang="ar">رياض الأطفال</span><span lang="en">Kindergarten</span></h3><p><span lang="ar">مستويات K1 وKG2 والتمهيدي، بتأسيس متدرّج في القراءة والحساب واللغة الإنجليزية.</span><span lang="en">K1, KG2 and Reception, with a graduated foundation in literacy, numeracy and English.</span></p><span class="g"><span lang="ar">3 مستويات</span><span lang="en">3 levels</span></span></div>
+    <div class="st"><div class="no">II</div><h3><span lang="ar">التعليم الابتدائي</span><span lang="en">Primary</span></h3><p><span lang="ar">من الصف الأول إلى السادس، لبناء المهارات الأساسية والتفكير والقيم.</span><span lang="en">Grades 1 to 6, building core skills, reasoning and values.</span></p><span class="g"><span lang="ar">الصفوف <span class="n">1–6</span></span><span lang="en">Grades 1–6</span></span></div>
+    <div class="st"><div class="no">III</div><h3><span lang="ar">التعليم الإعدادي</span><span lang="en">Preparatory</span></h3><p><span lang="ar">من الصف السابع إلى التاسع، بفصول منفصلة للبنين والبنات.</span><span lang="en">Grades 7 to 9, with separate classes for boys and girls.</span></p><span class="g"><span lang="ar">الصفوف <span class="n">7–9</span></span><span lang="en">Grades 7–9</span></span></div>
+    <div class="st"><div class="no">IV</div><h3><span lang="ar">التعليم الثانوي</span><span lang="en">Secondary</span></h3><p><span lang="ar">ثلاث سنوات تنتهي بالشهادة الثانوية، مع توجيه أكاديمي للدراسة الجامعية.</span><span lang="en">Three years leading to the secondary certificate, with academic guidance toward university.</span></p><span class="g"><span lang="ar">السنوات <span class="n">1–3</span></span><span lang="en">Years 1–3</span></span></div>
+  </div>
+</div></section>
+
+<style>
+.ach{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.acc{background:var(--navy);color:#fff;padding:38px;border-top:4px solid var(--gold);position:sticky;top:110px}
+.acc .k{color:var(--gold2);font-size:14px}
+.acc h3{color:#fff;font-size:clamp(24px,2.4vw,30px);margin:6px 0 12px}
+.acc p{color:#cbd4e4;font-size:15.5px}
+.acc ul{list-style:none;margin-top:18px;border-top:1px solid rgba(246,196,69,.35)}
+.acc li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px}
+.acc li b{color:var(--gold2);font-weight:500;white-space:nowrap}
+.al{display:grid;gap:0}
+.ai{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.ai:first-child{padding-top:0}
+.ai .m{width:52px;height:52px;border:1px solid var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--gold)}
+.ai h3{font-size:20px;margin-bottom:4px}
+.ai p{color:var(--muted);font-size:15.5px}
+@media(max-width:900px){.ach{grid-template-columns:1fr}.acc{position:static}}
+</style>
+<section class="sec" id="achievements"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">أعمالنا وإنجازاتنا</span><span lang="en">Our work &amp; achievements</span></div>
+    <h2><span lang="ar">ما نقدّمه يتجاوز الفصل الدراسي</span><span lang="en">Work that goes beyond the classroom</span></h2>
+    <p><span lang="ar">تعمل المدرسة وفق خطة تطوير واضحة تشمل الجودة، والتحوّل الرقمي، وتطوير المعلم، والأنشطة، وخدمة المجتمع.</span><span lang="en">The school follows a clear development plan covering quality, digital transformation, teacher development, student activities and community service.</span></p></div>
+  <div class="ach">
+    <div class="acc">
+      <div class="k"><span lang="ar">الجودة والاعتماد المؤسسي</span><span lang="en">Quality &amp; institutional accreditation</span></div>
+      <h3><span lang="ar">ملف الاعتماد المؤسسي</span><span lang="en">Institutional accreditation file</span></h3>
+      <p><span lang="ar">استكملت لجنة الجودة بالمدرسة الدراسة الذاتية وملف الاعتماد المؤسسي وفق المعايير الوطنية السبعة لجودة المؤسسات التعليمية، وسلّمته إلى المركز العام للتدريب وتطوير التعليم.</span><span lang="en">The school's quality committee completed the self-study and institutional accreditation file against the seven national quality standards for educational institutions, and submitted it to the General Centre for Training and Educational Development.</span></p>
+      <ul>
+        <li><span lang="ar">المعايير الوطنية المغطّاة</span><span lang="en">National standards covered</span><b class="n">7</b></li>
+        <li><span lang="ar">بنود قائمة الأدلة</span><span lang="en">Evidence items</span><b class="n">88</b></li>
+        <li><span lang="ar">تاريخ التسليم</span><span lang="en">Submitted</span><b class="n">09/12/2026</b></li>
+      </ul>
+    </div>
+    <div class="al">
+      <div class="ai"><div class="m">01</div><div><h3><span lang="ar">منصّة تعليمية رقمية من تطوير المدرسة</span><span lang="en">An in-house digital learning platform</span></h3><p><span lang="ar">مجموعة من التطبيقات التعليمية التفاعلية في الرياضيات والعلوم واللغتين العربية والإنجليزية، صمّمها قسم التقنية والتطوير الرقمي بالمدرسة وفق المنهج الليبي، من بينها معمل افتراضي يضم تسع تجارب علمية تفاعلية، وتطبيق «شمس البيان» للتعبير والكتابة.</span><span lang="en">A suite of interactive learning applications in mathematics, science, Arabic and English, designed in-house by the school's Technology and Digital Development unit to the Libyan curriculum — including a virtual laboratory with nine interactive experiments and the "Shams Al-Bayan" writing application.</span></p></div></div>
+      <div class="ai"><div class="m">02</div><div><h3><span lang="ar">برنامج «شمس الابتكار»</span><span lang="en">The "Shams Innovation" programme</span></h3><p><span lang="ar">برنامج تطوير مؤسسي يضم 19 مبادرة في ثلاثة محاور: التطوير التعليمي، والتوثيق والحضور، والشراكة المجتمعية، مع متابعة أسبوعية على مدار 36 أسبوعاً.</span><span lang="en">An institutional development programme of 19 initiatives across three pillars — educational development, documentation and presence, and community partnership — tracked weekly over 36 weeks.</span></p></div></div>
+      <div class="ai"><div class="m">03</div><div><h3><span lang="ar">برنامج «رحلة تطوير المعلم»</span><span lang="en">The "Teacher Development Journey"</span></h3><p><span lang="ar">تدريب داخلي مستمر للمعلمين في الدروس الإبداعية، والسبورة الذكية، والذكاء الاصطناعي، والتعلّم التعاوني، إلى جانب تدريب دوري مع شركائنا الأكاديميين.</span><span lang="en">Continuous in-house training in creative lessons, interactive whiteboards, artificial intelligence and cooperative learning, alongside periodic training with our academic partners.</span></p></div></div>
+      <div class="ai"><div class="m">04</div><div><h3><span lang="ar">التقنية والبرمجة والذكاء الاصطناعي</span><span lang="en">Technology, coding &amp; AI</span></h3><p><span lang="ar">معمل حاسوب مجهّز، وتقدّمت المدرسة للمشاركة في البرنامج التجريبي TOFAS للعام 2026–2027 في الرياضيات (الصفوف 7–9) والذكاء الاصطناعي والبرمجة (الصفوف 10–11).</span><span lang="en">An equipped computer lab and an application to take part in the 2026–2027 TOFAS pilot in mathematics (grades 7–9) and AI &amp; coding (grades 10–11).</span></p></div></div>
+      <div class="ai"><div class="m">05</div><div><h3><span lang="ar">الإذاعة المدرسية والإعلام</span><span lang="en">School radio &amp; media</span></h3><p><span lang="ar">استوديو إذاعة مدرسية يبثّ داخل المدرسة، وبودكاست «شمس الوطن»، وقناة تعليمية على يوتيوب تقدّم محتوى هادفاً للأطفال.</span><span lang="en">An in-school radio studio with internal broadcasting, the "Shams Alwatan" podcast, and an educational YouTube channel for children.</span></p></div></div>
+      <div class="ai"><div class="m">06</div><div><h3><span lang="ar">الأنشطة وخدمة المجتمع</span><span lang="en">Activities &amp; community service</span></h3><p><span lang="ar">جدول شهري للأنشطة، وورش «من أيدينا» للمهارات اليدوية، وفرص للطلاب لاقتراح مبادراتهم وتنفيذها، ومشاركة مستمرة في العمل الخيري بالمجتمع المحلي.</span><span lang="en">A monthly activities calendar, "Min Aydina" handicraft workshops, opportunities for students to propose and lead their own initiatives, and ongoing charitable work in the local community.</span></p></div></div>
+    </div>
+  </div>
+</div></section>
+
+
+<style>
+.tour{background:#fff;border-top:1px solid var(--line)}
+.tv{position:relative;height:min(72vh,620px);background:#0b1d4f;overflow:hidden;cursor:grab;touch-action:none;user-select:none}
+.tv.drag{cursor:grabbing}
+.tv .sc{position:absolute;inset:0;opacity:0;transition:opacity .7s,transform .9s;transform:scale(1.04)}
+.tv .sc.on{opacity:1;transform:scale(1)}
+.tv .sc.go{opacity:0;transform:scale(1.35)}
+.tv .pan{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform}
+.tv .pan img{width:100%;height:100%;display:block;pointer-events:none;-webkit-user-drag:none}
+.tv .ph{width:100%;height:100%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#1d3c6c,#0b1d4f 70%);color:#c2cdea;text-align:center}
+.tv .ph div{border:1px dashed rgba(246,196,69,.5);padding:22px 30px;max-width:80%}
+.tv .ph b{display:block;font-family:Amiri,serif;color:var(--gold2);font-size:26px}
+.hs{position:absolute;transform:translate(-50%,-50%);border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:#fff;font:inherit;font-size:14px;z-index:3}
+.hs i{width:56px;height:56px;border-radius:50%;background:rgba(18,41,107,.55);border:2px solid var(--gold2);display:grid;place-items:center;font-style:normal;font-size:24px;backdrop-filter:blur(4px);animation:pl 2.2s infinite}
+.hs span{background:rgba(10,26,70,.8);padding:3px 12px;white-space:nowrap}
+.hs:hover i,.hs:focus-visible i{background:var(--gold)}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(246,196,69,.6)}70%{box-shadow:0 0 0 16px rgba(246,196,69,0)}100%{box-shadow:0 0 0 0 rgba(246,196,69,0)}}
+.tbar{position:absolute;inset-inline:0;bottom:0;z-index:4;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:18px 22px;background:linear-gradient(transparent,rgba(10,26,70,.85))}
+.tbar h3{color:#fff;font-size:24px}
+.tbar small{color:var(--gold2)}
+.tbar .ctl{display:flex;gap:8px}
+.tbar button{min-width:44px;height:44px;border:1px solid rgba(255,255,255,.4);background:rgba(10,26,70,.5);color:#fff;font:inherit;cursor:pointer;padding:0 12px}
+.tbar button:hover{background:var(--gold);border-color:var(--gold)}
+.hint{position:absolute;top:16px;inset-inline-start:16px;z-index:4;background:rgba(10,26,70,.7);color:#e3e9f7;font-size:13px;padding:6px 12px}
+.rooms{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:thin}
+.rooms button{flex:none;border:1px solid var(--line);background:#fff;font:inherit;font-size:14.5px;padding:9px 16px;cursor:pointer;color:var(--ink);min-height:44px}
+.rooms button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.rooms .grp{flex:none;align-self:center;font-size:13px;color:var(--gold);padding-inline:10px 2px;border-inline-start:2px solid var(--gold);margin-inline-start:8px}
+.rooms button .d{display:inline-block;width:20px;color:var(--gold);font-family:"Cormorant Garamond",serif}
+</style>
+<section class="sec tour" id="tour"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">الزيارة الافتراضية</span><span lang="en">Virtual tour</span></div>
+    <h2><span lang="ar">تجوّل في المدرسة</span><span lang="en">Walk through the school</span></h2>
+    <p><span lang="ar">اضغط على الأسهم داخل الصورة للانتقال بين أركان المدرسة، واسحب الصورة يميناً ويساراً للتلفّت حولك.</span><span lang="en">Tap the arrows inside the image to move between areas of the school, and drag the image to look around.</span></p></div>
+  <div class="tv" id="tv" aria-live="polite">
+    <div class="hint"><span lang="ar">✥ اسحب للتلفّت</span><span lang="en">✥ Drag to look around</span></div>
+    <div class="tbar"><div><small id="tn"></small><h3 id="tt"></h3></div>
+      <div class="ctl"><button id="tback" type="button" aria-label="Back">↩</button><button id="tfs" type="button" aria-label="Fullscreen">⛶</button></div></div>
+  </div>
+  <div class="rooms" id="rooms"></div>
+</div></section>
+
+<style>
+.ptn{background:var(--navy);color:#fff}
+.ptn .sh h2{color:#fff}.ptn .sh p{color:#c2cdea}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pc{background:rgba(255,255,255,.04);border:1px solid rgba(246,196,69,.28);padding:30px;display:flex;flex-direction:column}
+.pg .pc:last-child:nth-child(odd){grid-column:1/-1}
+.pc .loc{display:flex;justify-content:space-between;align-items:center;color:var(--gold2);font-size:13.5px;margin-bottom:14px}
+.pc .loc i{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:22px}
+.pc h3{color:#fff;font-size:23px;margin-bottom:8px}
+.pc p{color:#ccd5ee;font-size:15.5px}
+.pc ul{list-style:none;margin-top:14px;display:grid;gap:6px}
+.pc li{color:#e3e9f7;font-size:15px;display:flex;gap:10px}
+.pc li:before{content:"";flex:none;width:6px;height:6px;margin-top:11px;background:var(--gold)}
+.pc .cta{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pc .cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--gold);color:#fff;font-size:14.5px}
+.pc .cta a:hover{background:#c78c0f}
+.pc .cta small{color:#c2cdea}
+.po{margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;color:#ccd5ee;font-size:15px}
+.po b{color:var(--gold2);font-weight:500}
+@media(max-width:860px){.pg{grid-template-columns:1fr}}
+</style>
+<section class="sec ptn" id="partners"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">الشراكات</span><span lang="en">Partnerships</span></div>
+    <h2><span lang="ar">شراكات أكاديمية محلية ودولية</span><span lang="en">Local and international academic partnerships</span></h2>
+    <p><span lang="ar">تتعاون المدرسة مع جامعات وأكاديميات في ليبيا والأردن ومالطا، لتطوير معلميها وفتح مسارات أكاديمية لطلابها بعد الشهادة الثانوية.</span><span lang="en">The school works with universities and academies in Libya, Jordan and Malta to develop its teachers and open academic pathways for its students after the secondary certificate.</span></p></div>
+  <div class="pg">
+    <div class="pc">
+      <div class="loc"><span><span lang="ar">مالطا</span><span lang="en">Malta</span></span><i>AUM</i></div>
+      <h3><span lang="ar">الجامعة الأمريكية في مالطا</span><span lang="en">American University of Malta</span></h3>
+      <p><span lang="ar">المدرسة وكيل معتمد للجامعة، وترافق الطلاب في اختيار التخصص والتقديم والمتابعة حتى القبول.</span><span lang="en">The school is an accredited agent of the university, guiding students through programme choice, application and follow-up until admission.</span></p>
+      <ul>
+        <li><span lang="ar">خصم <span class="n">20%</span> للمسجّلين عن طريق المدرسة، من خريجيها ومن خارجها</span><span lang="en">20% discount for students registering through the school, graduates or otherwise</span></li>
+        <li><span lang="ar">سنة تحضيرية لمن لم يحصل على الشهادة الثانوية بعد</span><span lang="en">A preparatory year for students without a secondary certificate</span></li>
+        <li><span lang="ar">إجراءات التأشيرة تتمّ عن طريق الجامعة</span><span lang="en">Visa procedures handled through the university</span></li>
+      </ul>
+    </div>
+    <div class="pc">
+      <div class="loc"><span><span lang="ar">عمّان — الأردن</span><span lang="en">Amman — Jordan</span></span><i>MEAA</i></div>
+      <h3><span lang="ar">أكاديمية الشرق الأوسط لعلوم الطيران</span><span lang="en">Middle East Academy for Aviation Sciences</span></h3>
+      <p><span lang="ar">تعاون يتيح لطلاب المدرسة وخريجيها التعرّف على برامج علوم الطيران والتقديم عليها بإرشاد من المدرسة.</span><span lang="en">A cooperation that lets the school's students and graduates explore aviation-science programmes and apply with the school's guidance.</span></p>
+      <ul>
+        <li><span lang="ar">إرشاد في اختيار التخصص وإجراءات القبول</span><span lang="en">Guidance on programme choice and admission</span></li>
+        <li><span lang="ar">متابعة الطالب حتى الالتحاق</span><span lang="en">Follow-up until enrolment</span></li>
+      </ul>
+    </div>
+    <div class="pc">
+      <div class="loc"><span><span lang="ar">طرابلس — ليبيا</span><span lang="en">Tripoli — Libya</span></span><i>SMU</i></div>
+      <h3><span lang="ar">جامعة جنوب المتوسط</span><span lang="en">South Mediterranean University</span></h3>
+      <p><span lang="ar">شراكة لتطوير الكادر التعليمي من خلال برامج تدريب دورية يقدّمها أساتذة الجامعة لمعلمي المدرسة.</span><span lang="en">A partnership for staff development through periodic training programmes delivered by university faculty to the school's teachers.</span></p>
+    </div>
+  </div>
+  <div class="po"><b><span lang="ar">شركاء آخرون:</span><span lang="en">Other partners:</span></b>
+    <span><span lang="ar">أكاديمية ستيم — زيارات وتطوير موجّه للمعلمين</span><span lang="en">STEM Academy — visits and guided teacher development</span></span>
+    <span><span lang="ar">الكلية الدولية للغة الإنجليزية — تطوير تعليم الإنجليزية</span><span lang="en">International College for English — English teaching development</span></span>
+  </div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);background:#fff}
+.c{padding:30px 26px;border-inline-start:1px solid var(--line)}
+.c:first-child{border-inline-start:0}
+.c small{display:block;color:var(--gold);font-size:13.5px;margin-bottom:6px}
+.c b{font-weight:500;color:var(--navy);font-size:16px;overflow-wrap:anywhere}
+.c a:hover{color:var(--gold)}
+.mapl{display:inline-block;margin-top:24px;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px}
+@media(max-width:900px){.ct{grid-template-columns:repeat(2,minmax(0,1fr))}.c:nth-child(3){border-inline-start:0}.c:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.ct{grid-template-columns:1fr}.c{border-inline-start:0!important;border-top:1px solid var(--line)}.c:first-child{border-top:0}}
+</style>
+<section class="sec" id="contact"><div class="w">
+  <div class="sh"><div class="k"><span lang="ar">التواصل الرسمي</span><span lang="en">Official contact</span></div>
+    <h2><span lang="ar">مراسلات الإدارة</span><span lang="en">Correspondence with the administration</span></h2>
+    <p><span lang="ar">للمراسلات الرسمية، طلبات الشراكة، والاستفسارات المؤسسية.</span><span lang="en">For official correspondence, partnership requests and institutional enquiries.</span></p></div>
+  <div class="ct">
+    <div class="c"><small><span lang="ar">الهاتف</span><span lang="en">Telephone</span></small><a href="tel:+218911251525"><b class="n">+218 91-1251525</b></a><br><a href="tel:+218928700017"><b class="n">+218 92-8700017</b></a></div>
+    <div class="c"><small><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span></small><a href="mailto:alwatanschoolshams@gmail.com"><b>alwatanschoolshams@gmail.com</b></a></div>
+    <div class="c"><small><span lang="ar">العنوان</span><span lang="en">Address</span></small><b><span lang="ar">عين زارة — السدرة، خلف الملكية مول، طرابلس، ليبيا</span><span lang="en">Al-Sidra, Ain Zara, behind Al-Malakiya Mall, Tripoli, Libya</span></b></div>
+    <div class="c"><small><span lang="ar">أوقات العمل</span><span lang="en">Office hours</span></small><b><span lang="ar">الأحد – الخميس، <span class="n">8:00 – 14:00</span></span><span lang="en">Sunday – Thursday, 8:00 – 14:00</span></b></div>
+  </div>
+  <a class="mapl" href="https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9+%D9%85%D9%88%D9%84+%D8%B9%D9%8A%D9%86+%D8%B2%D8%A7%D8%B1%D8%A9+%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3" target="_blank" rel="noopener"><span lang="ar">عرض الموقع على خرائط Google ←</span><span lang="en">View on Google Maps →</span></a>
+  <style>.fbs{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}.fbs small{color:var(--muted);margin-inline-end:6px}.fbs a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;color:var(--navy)}.fbs a:hover{border-color:var(--gold);color:var(--gold)}</style>
+  <div class="fbs"><small><span lang="ar">واتساب:</span><span lang="en">WhatsApp:</span></small><a href="https://wa.me/218911251525" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg><span lang="ar">رياض الأطفال والابتدائي</span><span lang="en">Kindergarten &amp; primary</span>&nbsp;<b class="n" style="font-weight:500">+218 91-1251525</b></a><a href="https://wa.me/218928700017" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg><span lang="ar">الإعدادي والثانوي</span><span lang="en">Preparatory &amp; secondary</span>&nbsp;<b class="n" style="font-weight:500">+218 92-8700017</b></a></div>
+  <div class="fbs"><small><span lang="ar">صفحاتنا الرسمية على فيسبوك:</span><span lang="en">Our official Facebook pages:</span></small><a href="https://www.facebook.com/profile.php?id=61579366544162" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></svg><span lang="ar">رياض الأطفال</span><span lang="en">Kindergarten</span></a><a href="https://www.facebook.com/profile.php?id=100066580899613" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></svg><span lang="ar">المرحلة الابتدائية</span><span lang="en">Primary school</span></a><a href="https://www.facebook.com/profile.php?id=61559893504106" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></svg><span lang="ar">المرحلتان الإعدادية والثانوية</span><span lang="en">Preparatory & secondary</span></a></div>
+  <div class="fbs"><small><span lang="ar">تيك توك:</span><span lang="en">TikTok:</span></small><a href="https://www.tiktok.com/@shams_alwatan_school" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg><b class="n" style="font-weight:500">@shams_alwatan_school</b></a></div>
+</div></section>
+</main>
+
+<style>
+footer{background:#0b1d4f;color:#9fabc2;padding:40px 0 70px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .fb{display:flex;align-items:center;gap:14px}
+footer img{height:52px;width:auto;background:#fff;padding:5px;border-radius:2px}
+footer b{color:#fff;font-family:Amiri,serif;font-size:18px;display:block}
+</style>
+<footer><div class="ribbon" style="margin:-40px 0 36px"></div><div class="w">
+  <div class="fb"><img src="img/logo.webp" alt=""><div><b><span lang="ar">مدرسة شمس الوطن</span><span lang="en">Shams Alwatan School</span></b><span lang="ar">طرابلس — ليبيا</span><span lang="en">Tripoli — Libya</span></div></div>
+  <a href="https://www.facebook.com/profile.php?id=100066580899613" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;color:#f6c445"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></svg><span>Facebook</span></a>
+  <a href="https://www.tiktok.com/@shams_alwatan_school" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;color:#f6c445"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.7 5.7 0 1 0 4.9 5.6V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg><span>TikTok</span></a>
+  <div>© <span class="n" id="yr">2026</span> <span lang="ar">مدرسة شمس الوطن. جميع الحقوق محفوظة.</span><span lang="en">Shams Alwatan School. All rights reserved.</span></div>
+</div></footer>
+
+<script>const a0_0x4e17b2=a0_0x4981;(function(_0x14ef94,_0x1e76d4){const _0x1e274b=a0_0x4981,_0x159d75=_0x14ef94();while(!![]){try{const _0x580929=-parseInt(_0x1e274b(0x10b))/0x1*(parseInt(_0x1e274b(0x107))/0x2)+-parseInt(_0x1e274b(0xf8))/0x3*(-parseInt(_0x1e274b(0x106))/0x4)+parseInt(_0x1e274b(0xfb))/0x5+-parseInt(_0x1e274b(0x11c))/0x6*(parseInt(_0x1e274b(0x115))/0x7)+-parseInt(_0x1e274b(0xfa))/0x8*(-parseInt(_0x1e274b(0x108))/0x9)+parseInt(_0x1e274b(0xf7))/0xa+-parseInt(_0x1e274b(0x119))/0xb;if(_0x580929===_0x1e76d4)break;else _0x159d75['push'](_0x159d75['shift']());}catch(_0x4cba84){_0x159d75['push'](_0x159d75['shift']());}}}(a0_0x2602,0x70e67));function a0_0x4981(_0x3dca04,_0x59f732){_0x3dca04=_0x3dca04-0xf7;const _0x2602fe=a0_0x2602();let _0x498172=_0x2602fe[_0x3dca04];return _0x498172;}function a0_0x2602(){const _0x4a56d6=['toggle','dataset','remove','textContent','rtl','querySelectorAll','open','getFullYear','20QfUxBk','2HQqUDN','27wPGNSi','setItem','classList','573989uMslEe','forEach','lang','addEventListener','title','مدرسة\x20شمس\x20الوطن\x20|\x20Shams\x20Alwatan\x20School','Shams\x20Alwatan\x20School\x20|\x20Tripoli,\x20Libya','aria-expanded','burger','getItem','91ZZEExe','ltr','setAttribute','add','19832417obmDHw','dispatchEvent','click','191034xQQMnJ','8774040ORYARK','354102BlLoyl','getElementById','2450144cCbhTA','4334520BfmgtB','dir','documentElement'];a0_0x2602=function(){return _0x4a56d6;};return a0_0x2602();}{const root=document[a0_0x4e17b2(0xfd)],btn=document[a0_0x4e17b2(0xf9)](a0_0x4e17b2(0x10d)),nav=document[a0_0x4e17b2(0xf9)]('nav'),bg=document['getElementById'](a0_0x4e17b2(0x113)),set=_0x44dbfe=>{const _0x27db19=a0_0x4e17b2;root['lang']=_0x44dbfe,root[_0x27db19(0xfc)]=_0x44dbfe==='ar'?_0x27db19(0x102):_0x27db19(0x116),document[_0x27db19(0x10f)]=_0x44dbfe==='ar'?_0x27db19(0x110):_0x27db19(0x111);try{localStorage[_0x27db19(0x109)](_0x27db19(0x10d),_0x44dbfe);}catch(_0x22640f){}};let saved=null;try{saved=localStorage[a0_0x4e17b2(0x114)](a0_0x4e17b2(0x10d));}catch(a0_0xa18867){}if(saved==='en')set('en');const lp=document[a0_0x4e17b2(0xf9)]('lp');if(saved!=='ar'&&saved!=='en')lp[a0_0x4e17b2(0x10a)][a0_0x4e17b2(0x118)]('on');lp['querySelectorAll']('button')[a0_0x4e17b2(0x10c)](_0x311b1e=>_0x311b1e['addEventListener'](a0_0x4e17b2(0x11b),()=>{const _0x2cb650=a0_0x4e17b2,_0x575218=root[_0x2cb650(0x10d)];set(_0x311b1e[_0x2cb650(0xff)]['l']),lp[_0x2cb650(0x10a)][_0x2cb650(0x100)]('on');if(_0x575218!==_0x311b1e['dataset']['l'])btn[_0x2cb650(0x11a)](new CustomEvent('relang'));})),btn[a0_0x4e17b2(0x10e)](a0_0x4e17b2(0x11b),()=>set(root[a0_0x4e17b2(0x10d)]==='ar'?'en':'ar')),bg[a0_0x4e17b2(0x10e)](a0_0x4e17b2(0x11b),()=>{const _0x587523=a0_0x4e17b2,_0x15357e=nav['classList'][_0x587523(0xfe)](_0x587523(0x104));bg[_0x587523(0x117)](_0x587523(0x112),_0x15357e);}),nav[a0_0x4e17b2(0x103)]('a')[a0_0x4e17b2(0x10c)](_0x22b43e=>_0x22b43e[a0_0x4e17b2(0x10e)](a0_0x4e17b2(0x11b),()=>nav['classList'][a0_0x4e17b2(0x100)](a0_0x4e17b2(0x104)))),document[a0_0x4e17b2(0xf9)]('yr')[a0_0x4e17b2(0x101)]=new Date()[a0_0x4e17b2(0x105)]();}</script>
+<script>function a0_0x476e(_0x472724,_0x62060a){_0x472724=_0x472724-0x9f;const _0x20e45b=a0_0x20e4();let _0x476e49=_0x20e45b[_0x472724];return _0x476e49;}const a0_0x3e64aa=a0_0x476e;function a0_0x20e4(){const _0x48de8e=['px,','المسرح','kg-class','fac','Primary\x20school\x20building','Prayer\x20room','Secondary\x20yard\x20—\x20theatre\x20building','General\x20Director\x27s\x20office','مكتب\x20الخدمة\x20الاجتماعية','fullscreenElement','forEach','translate(','courts','getElementById','turf','فصل\x20الصف\x20الأول','library','decoding','addEventListener','ملعب\x20كرة\x20القدم','School\x20clinic','querySelectorAll','الساحات\x20الخارجية','indexOf','أركان\x20التعلّم','kg-class2','green-walk','relang','clientX','annex','img/tour/','واجهة\x20مبنى\x20المدرسة\x20الابتدائية','lab2','clinic','exitFullscreen','قاعة\x20المنتسوري','classList','corridor','pop','الاستقبال\x20ومدخل\x20المالية','Parents\x27\x20waiting\x20area','transform','dataset','218536kbZTFp','5693092kkpHih','station','max','ملعب\x20كرة\x20السلة','out','clientY','add','Finance\x20office','insertBefore','hall-building','height','371SnAlLh','تجهيزات\x20المعمل','معمل\x20العلوم','blue-corridor','Basketball\x20court','type','scrollBy','reception-side','rooms','basketball','Montessori\x20room','className','hall','Lobby','الإعدادي\x20والثانوي\x20والملاعب\x20والمسرح','style','lab','classroom','click','resize','drag','درج\x20المبنى\x20الابتدائي\x20—\x20الدور\x20الأول','appendChild','فصول\x20رياض\x20الأطفال','ساحة\x20الإعدادي\x20والثانوي','Library','<i>➜</i><span></span>','المصلى','Garden\x20walkway','append','.sc','pointermove','min','Kindergarten','ساحة\x20الإعدادي\x20والثانوي\x20—\x20مبنى\x20المسرح','building2','العيادة\x20المدرسية','getBoundingClientRect','stairs','Preparatory\x20&\x20secondary\x20yard','img','lang','querySelector','meeting','draggable','width','pointerdown','grade1','reception','length','مكتب\x20المدير\x20العام','Grade\x201\x20corridor','1178442RrAfgc','30719920NiWkZZ','ممر\x20فصول\x20الصف\x20الأول','async','85276eICvaL','sec','office','ممر\x20فصول\x20الثاني\x20والثالث','1370UEAMCK','reception-wide','front','Reception\x20desk','Reception\x20&\x20finance\x20entrance','المكتبة','فصل\x20الثاني\x20والثالث','src','.sc.on','البهو','clientWidth','ممر\x20رياض\x20الأطفال','Primary\x20building\x20stairs\x20—\x20first\x20floor','Football\x20pitch','sec-lobby','toggle','Kindergarten\x20classes','innerHTML','الحديقة\x20والممشى','span','الممر\x20الرئيسي','.hint','button','phone-doors','lobby','5161152AOzxEA','kg-corridor','رياض\x20الأطفال','createElement','Meeting\x20room','Sports\x20courts','textContent','Science\x20laboratory','Grades\x202–3\x20classroom','div','pointerup','prayer','kg-door','Grounds','<span\x20class=\x22d\x22></span>','.sc.on\x20.pan','مكتب\x20الاستقبال','فصول\x20الصف\x20الأول','Facilities','.jpg','documentElement','p-corridor','Primary','target','Grades\x202–3\x20corridor','adm','الإدارة\x20والاستقبال','remove','36ODhgni','Social\x20services\x20office','ممر\x20الصف\x20الأول\x20«محطة\x20شمس\x20الوطن»','smooth','left','garden-path','\x20—\x20','entrance','5CFaSxw','مدخل\x20الإدارة','63369zWdyTY','clientHeight','social'];a0_0x20e4=function(){return _0x48de8e;};return a0_0x20e4();}(function(_0x348720,_0x4fad4f){const _0x4dc13d=a0_0x476e,_0x3ed2f6=_0x348720();while(!![]){try{const _0x3fabb4=-parseInt(_0x4dc13d(0xa5))/0x1*(parseInt(_0x4dc13d(0xde))/0x2)+parseInt(_0x4dc13d(0xc2))/0x3+-parseInt(_0x4dc13d(0x117))/0x4*(parseInt(_0x4dc13d(0xe6))/0x5)+-parseInt(_0x4dc13d(0xa1))/0x6+-parseInt(_0x4dc13d(0x122))/0x7*(parseInt(_0x4dc13d(0x116))/0x8)+-parseInt(_0x4dc13d(0xe8))/0x9*(-parseInt(_0x4dc13d(0xa9))/0xa)+parseInt(_0x4dc13d(0xa2))/0xb;if(_0x3fabb4===_0x4fad4f)break;else _0x3ed2f6['push'](_0x3ed2f6['shift']());}catch(_0x22f1e4){_0x3ed2f6['push'](_0x3ed2f6['shift']());}}}(a0_0x20e4,0xd5b08));{const T=a0_0x3e64aa(0x109),S=[{'g':a0_0x3e64aa(0x11b),'id':a0_0x3e64aa(0xab),'ar':a0_0x3e64aa(0x10a),'en':a0_0x3e64aa(0xef),'img':a0_0x3e64aa(0xab),'w':0x438,'h':0x260,'to':[{'id':a0_0x3e64aa(0xaa),'x':0x1f,'y':0x3f},{'id':'garden-path','x':0x54,'y':0x42},{'id':a0_0x3e64aa(0x108),'x':0x8,'y':0x48}]},{'g':a0_0x3e64aa(0x11b),'id':a0_0x3e64aa(0xe3),'ar':a0_0x3e64aa(0xbb),'en':a0_0x3e64aa(0x13e),'img':a0_0x3e64aa(0xe3),'w':0x438,'h':0x260,'to':[{'id':'green-walk','x':0x1b,'y':0x3a},{'id':'building2','x':0x50,'y':0x34},{'id':a0_0x3e64aa(0xab),'x':0x28,'y':0x58}]},{'g':a0_0x3e64aa(0x11b),'id':a0_0x3e64aa(0x108),'ar':a0_0x3e64aa(0x9f),'en':a0_0x3e64aa(0xf2),'img':'annex','w':0x32a,'h':0x438,'to':[{'id':'front','x':0x2d,'y':0x58}]},{'g':a0_0x3e64aa(0xdb),'id':'green-walk','ar':a0_0x3e64aa(0xe7),'en':'Administration\x20entrance','img':a0_0x3e64aa(0x105),'w':0x3c0,'h':0x500,'to':[{'id':a0_0x3e64aa(0xaa),'x':0x22,'y':0x30},{'id':a0_0x3e64aa(0xe3),'x':0x32,'y':0x5c}]},{'g':a0_0x3e64aa(0xdb),'id':a0_0x3e64aa(0xe5),'ar':'انتظار\x20أولياء\x20الأمور','en':a0_0x3e64aa(0x113),'img':a0_0x3e64aa(0xe5),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0xaa),'x':0x3e,'y':0x4e},{'id':'lobby','x':0x53,'y':0x37},{'id':a0_0x3e64aa(0xab),'x':0xa,'y':0x3a}]},{'g':'adm','id':a0_0x3e64aa(0xaa),'ar':'الاستقبال','en':'Reception','img':a0_0x3e64aa(0xaa),'w':0x500,'h':0x3c0,'to':[{'id':'reception','x':0x32,'y':0x3c},{'id':a0_0x3e64aa(0xa7),'x':0x50,'y':0x38},{'id':'corridor','x':0x6,'y':0x32},{'id':a0_0x3e64aa(0xe5),'x':0x32,'y':0x5c}]},{'g':'adm','id':a0_0x3e64aa(0x152),'ar':a0_0x3e64aa(0xd2),'en':a0_0x3e64aa(0xac),'img':a0_0x3e64aa(0x152),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0x129),'x':0x5a,'y':0x3e},{'id':a0_0x3e64aa(0xaa),'x':0xc,'y':0x52}]},{'g':a0_0x3e64aa(0xdb),'id':a0_0x3e64aa(0x129),'ar':a0_0x3e64aa(0x112),'en':a0_0x3e64aa(0xad),'img':'reception-side','w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0xa7),'x':0x34,'y':0x34},{'id':'meeting','x':0x58,'y':0x48},{'id':a0_0x3e64aa(0x152),'x':0xc,'y':0x52}]},{'g':a0_0x3e64aa(0xdb),'id':a0_0x3e64aa(0xa7),'ar':'مكتب\x20المالية','en':a0_0x3e64aa(0x11e),'img':a0_0x3e64aa(0xa7),'w':0x438,'h':0x415,'to':[{'id':a0_0x3e64aa(0xaa),'x':0x32,'y':0x5d}]},{'g':a0_0x3e64aa(0xdb),'id':a0_0x3e64aa(0x14d),'ar':'قاعة\x20الاجتماعات','en':a0_0x3e64aa(0xc6),'img':a0_0x3e64aa(0x14d),'w':0x438,'h':0x32a,'to':[{'id':'reception-side','x':0x52,'y':0x32}]},{'g':a0_0x3e64aa(0xdb),'id':a0_0x3e64aa(0xc1),'ar':a0_0x3e64aa(0xb2),'en':a0_0x3e64aa(0x12f),'img':'lobby','w':0x438,'h':0x32a,'to':[{'id':'corridor','x':0x31,'y':0x3e},{'id':a0_0x3e64aa(0xe5),'x':0xc,'y':0x50}]},{'g':'kg','id':a0_0x3e64aa(0x110),'ar':a0_0x3e64aa(0xbd),'en':'Main\x20corridor','img':a0_0x3e64aa(0x110),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0xc3),'x':0x35,'y':0x2f},{'id':a0_0x3e64aa(0x10c),'x':0x1e,'y':0x34},{'id':a0_0x3e64aa(0xd7),'x':0x4c,'y':0x38},{'id':a0_0x3e64aa(0xc1),'x':0x32,'y':0x5a}]},{'g':'kg','id':'kg-corridor','ar':a0_0x3e64aa(0xb4),'en':'Kindergarten\x20corridor','img':a0_0x3e64aa(0xc3),'w':0x438,'h':0x32a,'to':[{'id':'kg-door','x':0x3f,'y':0x32},{'id':a0_0x3e64aa(0x110),'x':0xc,'y':0x55}]},{'g':'kg','id':a0_0x3e64aa(0xce),'ar':a0_0x3e64aa(0x139),'en':a0_0x3e64aa(0xb9),'img':a0_0x3e64aa(0xce),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0xed),'x':0x2e,'y':0x3a},{'id':'kg-corridor','x':0x5a,'y':0x52}]},{'g':'kg','id':a0_0x3e64aa(0xed),'ar':a0_0x3e64aa(0x10e),'en':a0_0x3e64aa(0x12c),'img':a0_0x3e64aa(0xed),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0x104),'x':0x58,'y':0x37},{'id':a0_0x3e64aa(0xce),'x':0x32,'y':0x5a}]},{'g':'kg','id':a0_0x3e64aa(0x104),'ar':a0_0x3e64aa(0x103),'en':'Learning\x20corners','img':a0_0x3e64aa(0x104),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0xed),'x':0xc,'y':0x55}]},{'g':'pr','id':'p-corridor','ar':a0_0x3e64aa(0xa3),'en':a0_0x3e64aa(0xa0),'img':a0_0x3e64aa(0xd7),'w':0x438,'h':0x25c,'to':[{'id':'phone-doors','x':0x44,'y':0x32},{'id':a0_0x3e64aa(0x118),'x':0x2f,'y':0x2e},{'id':a0_0x3e64aa(0x110),'x':0x8,'y':0x56}]},{'g':'pr','id':a0_0x3e64aa(0xc0),'ar':a0_0x3e64aa(0xd3),'en':'Grade\x201\x20classrooms','img':a0_0x3e64aa(0xc0),'w':0x438,'h':0x257,'to':[{'id':a0_0x3e64aa(0x151),'x':0x1c,'y':0x48},{'id':a0_0x3e64aa(0xd7),'x':0x32,'y':0x5d}]},{'g':'pr','id':a0_0x3e64aa(0x151),'ar':a0_0x3e64aa(0xfa),'en':'Grade\x201\x20classroom','img':a0_0x3e64aa(0x151),'w':0x438,'h':0x25e,'to':[{'id':'phone-doors','x':0xc,'y':0x56}]},{'g':'pr','id':a0_0x3e64aa(0x118),'ar':a0_0x3e64aa(0xe0),'en':'Grade\x201\x20\x22Shams\x20Alwatan\x20Station\x22','img':a0_0x3e64aa(0x118),'w':0x438,'h':0x25f,'to':[{'id':a0_0x3e64aa(0xb7),'x':0x34,'y':0x2a},{'id':a0_0x3e64aa(0xd7),'x':0xa,'y':0x56}]},{'g':'pr','id':a0_0x3e64aa(0xb7),'ar':'بهو\x20فصول\x20الثاني\x20والثالث','en':'Grades\x202–3\x20hall','img':a0_0x3e64aa(0xb7),'w':0x438,'h':0x25e,'to':[{'id':a0_0x3e64aa(0x125),'x':0x54,'y':0x3a},{'id':'classroom','x':0x5,'y':0x37},{'id':a0_0x3e64aa(0x118),'x':0x28,'y':0x5c}]},{'g':'pr','id':a0_0x3e64aa(0x125),'ar':a0_0x3e64aa(0xa8),'en':a0_0x3e64aa(0xda),'img':'blue-corridor','w':0x438,'h':0x25e,'to':[{'id':'classroom','x':0x34,'y':0x37},{'id':'stairs','x':0x24,'y':0x3e},{'id':a0_0x3e64aa(0xb7),'x':0x32,'y':0x5d}]},{'g':'pr','id':'classroom','ar':a0_0x3e64aa(0xaf),'en':a0_0x3e64aa(0xca),'img':a0_0x3e64aa(0x133),'w':0x438,'h':0x259,'to':[{'id':a0_0x3e64aa(0x125),'x':0x58,'y':0x56}]},{'g':'pr','id':a0_0x3e64aa(0x148),'ar':a0_0x3e64aa(0x137),'en':a0_0x3e64aa(0xb5),'img':a0_0x3e64aa(0x148),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0x125),'x':0x50,'y':0x58}]},{'g':a0_0x3e64aa(0xee),'id':a0_0x3e64aa(0xfb),'ar':a0_0x3e64aa(0xae),'en':a0_0x3e64aa(0x13b),'img':a0_0x3e64aa(0xfb),'w':0x438,'h':0x32a,'to':[{'id':'lab','x':0x55,'y':0x3c}]},{'g':a0_0x3e64aa(0xee),'id':a0_0x3e64aa(0x132),'ar':a0_0x3e64aa(0x124),'en':a0_0x3e64aa(0xc9),'img':a0_0x3e64aa(0x132),'w':0x438,'h':0x260,'to':[{'id':a0_0x3e64aa(0x10b),'x':0x48,'y':0x3a},{'id':'library','x':0x1c,'y':0x2d},{'id':'clinic','x':0x8,'y':0x55}]},{'g':a0_0x3e64aa(0xee),'id':a0_0x3e64aa(0x10b),'ar':a0_0x3e64aa(0x123),'en':'Laboratory\x20equipment','img':a0_0x3e64aa(0x10b),'w':0x438,'h':0x32a,'to':[{'id':a0_0x3e64aa(0x132),'x':0xc,'y':0x55}]},{'g':a0_0x3e64aa(0xee),'id':'clinic','ar':a0_0x3e64aa(0x146),'en':a0_0x3e64aa(0xff),'img':a0_0x3e64aa(0x10c),'w':0x500,'h':0x392,'to':[{'id':a0_0x3e64aa(0xea),'x':0x58,'y':0x41},{'id':a0_0x3e64aa(0x132),'x':0x32,'y':0x5e},{'id':a0_0x3e64aa(0x110),'x':0xa,'y':0x58}]},{'g':a0_0x3e64aa(0xee),'id':a0_0x3e64aa(0xea),'ar':a0_0x3e64aa(0xf3),'en':a0_0x3e64aa(0xdf),'img':'social','w':0x438,'h':0x32a,'to':[{'id':'prayer','x':0x5a,'y':0x37},{'id':'clinic','x':0xa,'y':0x58}]},{'g':'fac','id':a0_0x3e64aa(0xcd),'ar':a0_0x3e64aa(0x13d),'en':a0_0x3e64aa(0xf0),'img':a0_0x3e64aa(0xcd),'w':0x32a,'h':0x438,'to':[{'id':'social','x':0xf,'y':0x5a}]},{'g':'sec','id':a0_0x3e64aa(0x145),'ar':a0_0x3e64aa(0x13a),'en':a0_0x3e64aa(0x149),'img':a0_0x3e64aa(0x145),'w':0x438,'h':0x260,'to':[{'id':'courts','x':0x55,'y':0x3a},{'id':a0_0x3e64aa(0x120),'x':0x8,'y':0x3c},{'id':'front','x':0x1e,'y':0x5a}]},{'g':'sec','id':a0_0x3e64aa(0xf7),'ar':'الملاعب','en':a0_0x3e64aa(0xc7),'img':a0_0x3e64aa(0xf7),'w':0x438,'h':0x256,'to':[{'id':a0_0x3e64aa(0xf9),'x':0x2d,'y':0x3e},{'id':a0_0x3e64aa(0x120),'x':0x58,'y':0x3e},{'id':a0_0x3e64aa(0x145),'x':0x32,'y':0x5d}]},{'g':'sec','id':a0_0x3e64aa(0xf9),'ar':a0_0x3e64aa(0xfe),'en':a0_0x3e64aa(0xb6),'img':a0_0x3e64aa(0xf9),'w':0x438,'h':0x260,'to':[{'id':'basketball','x':0x3e,'y':0x37},{'id':a0_0x3e64aa(0xf7),'x':0xc,'y':0x55}]},{'g':a0_0x3e64aa(0xa6),'id':a0_0x3e64aa(0x12b),'ar':a0_0x3e64aa(0x11a),'en':a0_0x3e64aa(0x126),'img':a0_0x3e64aa(0x12b),'w':0x438,'h':0x260,'to':[{'id':a0_0x3e64aa(0xf9),'x':0xc,'y':0x52}]},{'g':'sec','id':a0_0x3e64aa(0x120),'ar':a0_0x3e64aa(0x144),'en':a0_0x3e64aa(0xf1),'img':'hall-building','w':0x500,'h':0x2d0,'to':[{'id':'hall','x':0x39,'y':0x3f},{'id':a0_0x3e64aa(0xf7),'x':0x6,'y':0x37},{'id':a0_0x3e64aa(0x145),'x':0x32,'y':0x5d}]},{'g':a0_0x3e64aa(0xa6),'id':a0_0x3e64aa(0x12e),'ar':a0_0x3e64aa(0xec),'en':'Theatre','img':'hall','w':0x500,'h':0x2d0,'to':[{'id':a0_0x3e64aa(0x120),'x':0x1e,'y':0x58}]}],G={'out':[a0_0x3e64aa(0x101),a0_0x3e64aa(0xcf)],'adm':[a0_0x3e64aa(0xdc),'Administration'],'kg':[a0_0x3e64aa(0xc4),a0_0x3e64aa(0x143)],'pr':['المرحلة\x20الابتدائية',a0_0x3e64aa(0xd8)],'fac':['المرافق',a0_0x3e64aa(0xd4)],'sec':[a0_0x3e64aa(0x130),'Secondary,\x20sports\x20&\x20theatre']},by=Object['fromEntries'](S['map'](_0x433cc5=>[_0x433cc5['id'],_0x433cc5])),tv=document[a0_0x3e64aa(0xf8)]('tv'),tt=document[a0_0x3e64aa(0xf8)]('tt'),tn=document[a0_0x3e64aa(0xf8)]('tn'),rooms=document[a0_0x3e64aa(0xf8)](a0_0x3e64aa(0x12a)),L=()=>document[a0_0x3e64aa(0xd6)][a0_0x3e64aa(0x14b)]==='en'?'en':'ar';let cur=null,hist=[],g={'pw':0x0,'ph':0x0,'x':0x0,'y':0x0};const fit=_0x2239d8=>{const _0x3331f1=a0_0x3e64aa,_0x181c42=tv[_0x3331f1(0xb3)],_0x2b3e7d=tv[_0x3331f1(0xe9)],_0x508d19=Math[_0x3331f1(0x119)](_0x181c42/cur['w'],_0x2b3e7d/cur['h'])*1.12;g['pw']=cur['w']*_0x508d19,g['ph']=cur['h']*_0x508d19,g['x']=(_0x181c42-g['pw'])/0x2,g['y']=(_0x2b3e7d-g['ph'])/0x2,_0x2239d8[_0x3331f1(0x131)][_0x3331f1(0x14f)]=g['pw']+'px',_0x2239d8['style'][_0x3331f1(0x121)]=g['ph']+'px',place(_0x2239d8);},clamp=()=>{const _0x43be5f=a0_0x3e64aa,_0x436430=tv['clientWidth'],_0x1fc7df=tv[_0x43be5f(0xe9)];g['x']=Math[_0x43be5f(0x142)](0x0,Math[_0x43be5f(0x119)](_0x436430-g['pw'],g['x'])),g['y']=Math[_0x43be5f(0x142)](0x0,Math[_0x43be5f(0x119)](_0x1fc7df-g['ph'],g['y']));},place=_0x209606=>{const _0x174d19=a0_0x3e64aa;clamp(),_0x209606[_0x174d19(0x131)][_0x174d19(0x114)]=_0x174d19(0xf6)+g['x']+_0x174d19(0xeb)+g['y']+'px)';},build=_0xc71f2f=>{const _0x2a14e0=a0_0x3e64aa,_0x8ab9bd=document[_0x2a14e0(0xc5)](_0x2a14e0(0xcb));_0x8ab9bd['className']='sc';const _0xe59cd0=document['createElement'](_0x2a14e0(0xcb));_0xe59cd0[_0x2a14e0(0x12d)]='pan';const _0x12427d=document['createElement'](_0x2a14e0(0x14a));return _0x12427d[_0x2a14e0(0xb0)]=T+_0xc71f2f['img']+_0x2a14e0(0xd5),_0x12427d['alt']=_0xc71f2f['ar']+_0x2a14e0(0xe4)+_0xc71f2f['en'],_0x12427d[_0x2a14e0(0x14f)]=_0xc71f2f['w'],_0x12427d[_0x2a14e0(0x121)]=_0xc71f2f['h'],_0x12427d[_0x2a14e0(0xfc)]=_0x2a14e0(0xa4),_0x12427d[_0x2a14e0(0x14e)]=![],_0xe59cd0[_0x2a14e0(0x138)](_0x12427d),_0xc71f2f['to'][_0x2a14e0(0xf5)](_0x5ceb39=>{const _0x29f432=_0x2a14e0,_0x4417de=by[_0x5ceb39['id']];if(!_0x4417de)return;const _0x17fce5=document['createElement'](_0x29f432(0xbf));_0x17fce5['className']='hs',_0x17fce5[_0x29f432(0x127)]=_0x29f432(0xbf),_0x17fce5['style'][_0x29f432(0xe2)]=_0x5ceb39['x']+'%',_0x17fce5['style']['top']=_0x5ceb39['y']+'%',_0x17fce5[_0x29f432(0xba)]=_0x29f432(0x13c),_0x17fce5['querySelector'](_0x29f432(0xbc))[_0x29f432(0xc8)]=_0x4417de[L()],_0x17fce5['addEventListener'](_0x29f432(0x134),_0x569159=>{_0x569159['stopPropagation'](),go(_0x5ceb39['id'],!![]);}),_0xe59cd0['appendChild'](_0x17fce5);}),_0x8ab9bd[_0x2a14e0(0x138)](_0xe59cd0),_0x8ab9bd;},go=(_0x506b27,_0x4ef0fe)=>{const _0x23a1b7=a0_0x3e64aa,_0x1305d5=by[_0x506b27];if(!_0x1305d5)return;if(_0x4ef0fe&&cur)hist['push'](cur['id']);cur=_0x1305d5;const _0x213d8e=tv['querySelector'](_0x23a1b7(0xb1)),_0x395b57=build(_0x1305d5);tv[_0x23a1b7(0x11f)](_0x395b57,tv[_0x23a1b7(0x14c)](_0x23a1b7(0xbe))),fit(_0x395b57['querySelector']('.pan')),requestAnimationFrame(()=>requestAnimationFrame(()=>{const _0x508e6a=_0x23a1b7;_0x395b57['classList']['add']('on'),_0x213d8e&&(_0x213d8e[_0x508e6a(0x10f)][_0x508e6a(0xdd)]('on'),_0x213d8e[_0x508e6a(0x10f)][_0x508e6a(0x11d)]('go'),setTimeout(()=>_0x213d8e[_0x508e6a(0xdd)](),0x384));})),tt[_0x23a1b7(0xc8)]=_0x1305d5[L()],tn[_0x23a1b7(0xc8)]=S[_0x23a1b7(0x102)](_0x1305d5)+0x1+'\x20/\x20'+S[_0x23a1b7(0x153)],rooms[_0x23a1b7(0x100)](_0x23a1b7(0xbf))['forEach'](_0x1beef3=>{const _0x6d8d60=_0x23a1b7,_0x3a28e6=_0x1beef3[_0x6d8d60(0x115)]['id']===_0x506b27;_0x1beef3[_0x6d8d60(0x10f)][_0x6d8d60(0xb8)]('on',_0x3a28e6);if(_0x3a28e6){const _0x2ebda5=_0x1beef3['getBoundingClientRect'](),_0x1595f3=rooms[_0x6d8d60(0x147)]();rooms[_0x6d8d60(0x128)]({'left':_0x2ebda5[_0x6d8d60(0xe2)]-_0x1595f3[_0x6d8d60(0xe2)]-(_0x1595f3['width']-_0x2ebda5[_0x6d8d60(0x14f)])/0x2,'behavior':_0x6d8d60(0xe1)});}});const _0xc47f80=S[S[_0x23a1b7(0x102)](_0x1305d5)+0x1];if(_0xc47f80){const _0xa13774=new Image();_0xa13774[_0x23a1b7(0xb0)]=T+_0xc47f80[_0x23a1b7(0x14a)]+_0x23a1b7(0xd5);}},drawRooms=()=>{const _0x34fec1=a0_0x3e64aa;rooms[_0x34fec1(0xba)]='';let _0x139cfd=null;S[_0x34fec1(0xf5)]((_0x4f18a7,_0x2bd4ec)=>{const _0x104d6f=_0x34fec1;if(_0x4f18a7['g']!==_0x139cfd){_0x139cfd=_0x4f18a7['g'];const _0x328be4=document[_0x104d6f(0xc5)]('span');_0x328be4[_0x104d6f(0x12d)]='grp',_0x328be4[_0x104d6f(0xc8)]=G[_0x4f18a7['g']][L()==='ar'?0x0:0x1],rooms[_0x104d6f(0x138)](_0x328be4);}const _0x128a7e=document['createElement']('button');_0x128a7e[_0x104d6f(0x127)]=_0x104d6f(0xbf),_0x128a7e['dataset']['id']=_0x4f18a7['id'],_0x128a7e[_0x104d6f(0xba)]=_0x104d6f(0xd0),_0x128a7e[_0x104d6f(0x14c)]('.d')[_0x104d6f(0xc8)]=_0x2bd4ec+0x1,_0x128a7e[_0x104d6f(0x13f)](_0x4f18a7[L()]),_0x128a7e[_0x104d6f(0xfd)]('click',()=>{go(_0x4f18a7['id'],!![]);}),rooms[_0x104d6f(0x138)](_0x128a7e);});};drawRooms(),go(a0_0x3e64aa(0xab),![]),document[a0_0x3e64aa(0xf8)]('tback')['addEventListener'](a0_0x3e64aa(0x134),()=>{const _0x341171=a0_0x3e64aa;if(hist[_0x341171(0x153)])go(hist[_0x341171(0x111)](),![]);}),document[a0_0x3e64aa(0xf8)]('tfs')[a0_0x3e64aa(0xfd)](a0_0x3e64aa(0x134),()=>{const _0x5b45f0=a0_0x3e64aa;try{document[_0x5b45f0(0xf4)]?document[_0x5b45f0(0x10d)]():tv['requestFullscreen']();}catch(_0x3c5f2c){}});let sp=null;tv[a0_0x3e64aa(0xfd)](a0_0x3e64aa(0x150),_0x158da7=>{const _0x4cac77=a0_0x3e64aa;if(_0x158da7[_0x4cac77(0xd9)]['closest']('button'))return;sp={'x':_0x158da7[_0x4cac77(0x107)],'y':_0x158da7['clientY'],'gx':g['x'],'gy':g['y']},tv[_0x4cac77(0x10f)]['add']('drag');}),addEventListener(a0_0x3e64aa(0x141),_0x4d35d2=>{const _0x25fe28=a0_0x3e64aa;if(!sp)return;g['x']=sp['gx']+(_0x4d35d2[_0x25fe28(0x107)]-sp['x']),g['y']=sp['gy']+(_0x4d35d2[_0x25fe28(0x11c)]-sp['y']);const _0x116feb=tv[_0x25fe28(0x14c)](_0x25fe28(0xd1));if(_0x116feb)place(_0x116feb);}),addEventListener(a0_0x3e64aa(0xcc),()=>{const _0x49dd96=a0_0x3e64aa;sp=null,tv['classList']['remove'](_0x49dd96(0x136));}),addEventListener(a0_0x3e64aa(0x135),()=>{const _0x4864fc=a0_0x3e64aa,_0x29bb16=tv[_0x4864fc(0x14c)](_0x4864fc(0xd1));if(_0x29bb16)fit(_0x29bb16);}),document[a0_0x3e64aa(0xfd)]('fullscreenchange',()=>setTimeout(()=>{const _0x4574fd=a0_0x3e64aa,_0x48f3dd=tv[_0x4574fd(0x14c)]('.sc.on\x20.pan');if(_0x48f3dd)fit(_0x48f3dd);},0x64));const relang=()=>{const _0x1d8abe=a0_0x3e64aa;drawRooms();const _0x3573ef=cur['id'];tv['querySelectorAll'](_0x1d8abe(0x140))[_0x1d8abe(0xf5)](_0x4997cd=>_0x4997cd[_0x1d8abe(0xdd)]()),go(_0x3573ef,![]);};document['getElementById']('lang')[a0_0x3e64aa(0xfd)](a0_0x3e64aa(0x134),relang),document[a0_0x3e64aa(0xf8)](a0_0x3e64aa(0x14b))['addEventListener'](a0_0x3e64aa(0x106),relang);}</script>
+<script>function a0_0x5bce(_0x445c93,_0x2b3306){_0x445c93=_0x445c93-0xb4;const _0x96ca95=a0_0x96ca();let _0x5bcef6=_0x96ca95[_0x445c93];return _0x5bcef6;}const a0_0x9385fa=a0_0x5bce;(function(_0x10c607,_0x9a30b1){const _0x20a8df=a0_0x5bce,_0x5ab8aa=_0x10c607();while(!![]){try{const _0x17e4c7=parseInt(_0x20a8df(0xb8))/0x1+-parseInt(_0x20a8df(0xb7))/0x2*(-parseInt(_0x20a8df(0xcb))/0x3)+-parseInt(_0x20a8df(0xb5))/0x4*(parseInt(_0x20a8df(0xc0))/0x5)+parseInt(_0x20a8df(0xc4))/0x6*(-parseInt(_0x20a8df(0xbc))/0x7)+-parseInt(_0x20a8df(0xbe))/0x8+-parseInt(_0x20a8df(0xbf))/0x9*(parseInt(_0x20a8df(0xd3))/0xa)+-parseInt(_0x20a8df(0xd1))/0xb*(-parseInt(_0x20a8df(0xc9))/0xc);if(_0x17e4c7===_0x9a30b1)break;else _0x5ab8aa['push'](_0x5ab8aa['shift']());}catch(_0x24e68a){_0x5ab8aa['push'](_0x5ab8aa['shift']());}}}(a0_0x96ca,0x2867e));function a0_0x96ca(){const _0x24835b=['left','height','clientX','328872uTsgVz','clientY','2022lpkHMz','89315NuuDYQ','addEventListener','.hero','min','276927YPJLbZ','width','2055648mthRMF','31221kgSWUW','10TJAqpk','add','pointermove','perspective(900px)\x20rotateY(','24nCVPtU','deg)\x20rotateX(','l3s','gamma','transform','12jPwMvb','getBoundingClientRect','429gRWlGl','remove','live','getElementById','beta','deviceorientation','7951449vIhikF','max','610soETYL','classList','closest'];a0_0x96ca=function(){return _0x24835b;};return a0_0x96ca();}{const box=document[a0_0x9385fa(0xce)]('l3'),st=document[a0_0x9385fa(0xce)](a0_0x9385fa(0xc6));let t;const tilt=(_0x3524ff,_0x476a36)=>{const _0x2f4219=a0_0x9385fa;st[_0x2f4219(0xd4)][_0x2f4219(0xc1)](_0x2f4219(0xcd)),st['style']['transform']=_0x2f4219(0xc3)+_0x3524ff*0x1e+_0x2f4219(0xc5)+-_0x476a36*0x14+'deg)\x20translateY(-6px)',clearTimeout(t),t=setTimeout(()=>{const _0x35b281=_0x2f4219;st['classList'][_0x35b281(0xcc)](_0x35b281(0xcd)),st['style'][_0x35b281(0xc8)]='';},0x640);},hero=box[a0_0x9385fa(0xd5)](a0_0x9385fa(0xba));hero[a0_0x9385fa(0xb9)](a0_0x9385fa(0xc2),_0x5ba874=>{const _0x42d88d=a0_0x9385fa,_0x11e358=box[_0x42d88d(0xca)]();tilt(Math['max'](-0x1,Math['min'](0x1,(_0x5ba874[_0x42d88d(0xb4)]-(_0x11e358[_0x42d88d(0xd6)]+_0x11e358[_0x42d88d(0xbd)]/0x2))/_0x11e358['width'])),Math[_0x42d88d(0xd2)](-0x1,Math['min'](0x1,(_0x5ba874[_0x42d88d(0xb6)]-(_0x11e358['top']+_0x11e358[_0x42d88d(0xd7)]/0x2))/_0x11e358[_0x42d88d(0xd7)])));}),addEventListener(a0_0x9385fa(0xd0),_0x1a5292=>{const _0x23504c=a0_0x9385fa;if(_0x1a5292[_0x23504c(0xc7)]==null)return;tilt(Math[_0x23504c(0xd2)](-0x1,Math['min'](0x1,_0x1a5292[_0x23504c(0xc7)]/0x1e)),Math['max'](-0x1,Math[_0x23504c(0xbb)](0x1,(_0x1a5292[_0x23504c(0xcf)]-0x2d)/0x1e)));});}</script>
+<script data-goatcounter="https://shams-alwatan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="../sign.js" data-pos="left" defer></script>
+</body>
+</html>
