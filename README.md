@@ -2,6 +2,7 @@
 
 **كل الروابط في صفحة واحدة**: https://khadijaabdlhadi-bot.github.io/shams-apps/links/
 
+- **رحلة أشعّة الشمس — لعبة المراجعة السينمائية (5 حرّاس عمالقة، راوٍ وفيديوهات واهتزازات، 12 صفاً من الابتدائي إلى الثانوي وكل المواد، ونهاية ملحمية بطلها شعار المدرسة)**: https://khadijaabdlhadi-bot.github.io/shams-apps/rihlat-al-shams/
 - **معلّمتي للفرنسية (الوحدتان 4 و5 والمراجعة: 24 درساً قصيراً، كلمة في كل شاشة بالصورة والصوت، امتحانات من 10، وحلول الصفحات)**: https://khadijaabdlhadi-bot.github.io/shams-apps/french-tutor/
 - **امتحان اللغة العربية — الصف الثالث (الضمائر، أسماء الإشارة، المذكر والمؤنث، المفرد والجمع، ترتيب الكلمات، أسئلة كتابية، وامتحان من 15 سؤالًا)**: https://khadijaabdlhadi-bot.github.io/shams-apps/arabic-exam-3/
 - **الموقع الرسمي لمدرسة شمس الوطن — معاينة (عربي وإنجليزي، الإنجازات والشراكات، زيارة افتراضية لـ 36 ركناً)**: https://khadijaabdlhadi-bot.github.io/shams-apps/school-site/
