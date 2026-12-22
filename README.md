@@ -2,6 +2,7 @@
 
 **كل الروابط في صفحة واحدة**: https://khadijaabdlhadi-bot.github.io/shams-apps/links/
 
+- **امتحان اللغة العربية — الصف الثالث (الضمائر، أسماء الإشارة، المذكر والمؤنث، المفرد والجمع، ترتيب الكلمات، أسئلة كتابية، وامتحان من 15 سؤالًا)**: https://khadijaabdlhadi-bot.github.io/shams-apps/arabic-exam-3/
 - **الموقع الرسمي لمدرسة شمس الوطن — معاينة (عربي وإنجليزي، الإنجازات والشراكات، زيارة افتراضية لـ 36 ركناً)**: https://khadijaabdlhadi-bot.github.io/shams-apps/school-site/
 - **توثيق أنشطة الأقسام — قسم اللغة الإنجليزية (توثيق الأنشطة بالصور، متابعة حالات الطلاب مع الأخصائية ووليّ الأمر، تقرير شهري للقسم، طباعة A4 بشعار المدرسة، وإرسال PDF إلى واتساب)**: https://khadijaabdlhadi-bot.github.io/shams-apps/english-activities/
 - **World Weather Report — النشرة الجوية العالمية (خلفية متحركة لنشرة طقس يقدّمها الطلبة: طرابلس ولندن ونيوزيلندا وفنلندا ودبي بمؤثرات وأصوات، بطاقة الحرارة، شريط أخبار، يتقدّم بالريموت)**: https://khadijaabdlhadi-bot.github.io/shams-apps/weather-report/
