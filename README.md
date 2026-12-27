@@ -2,6 +2,7 @@
 
 **كل الروابط في صفحة واحدة**: https://khadijaabdlhadi-bot.github.io/shams-apps/links/
 
+- **Benny and the Lost Days — قصة أيام الأسبوع بالإنجليزي (عرض تلقائي للبروجيكتور ولمس للسبورة الذكية + كروت للطباعة)**: https://khadijaabdlhadi-bot.github.io/shams-apps/benny-days/
 - **رحلة أشعّة الشمس — لعبة المراجعة السينمائية (5 حرّاس عمالقة، راوٍ وفيديوهات واهتزازات، 12 صفاً من الابتدائي إلى الثانوي وكل المواد، تحدّي من 2 إلى 6 أصدقاء عن بُعد، مسابقة 4 فرق للفصل، ونهاية ملحمية بطلها شعار المدرسة)**: https://khadijaabdlhadi-bot.github.io/shams-apps/rihlat-al-shams/
 - **معلّمتي للفرنسية (الوحدتان 4 و5 والمراجعة: 24 درساً قصيراً، كلمة في كل شاشة بالصورة والصوت، امتحانات من 10، وحلول الصفحات)**: https://khadijaabdlhadi-bot.github.io/shams-apps/french-tutor/
 - **امتحان اللغة العربية — الصف الثالث (الضمائر، أسماء الإشارة، المذكر والمؤنث، المفرد والجمع، ترتيب الكلمات، أسئلة كتابية، وامتحان من 15 سؤالًا)**: https://khadijaabdlhadi-bot.github.io/shams-apps/arabic-exam-3/
