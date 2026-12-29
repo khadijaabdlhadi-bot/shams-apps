@@ -2,6 +2,7 @@
 
 **كل الروابط في صفحة واحدة**: https://khadijaabdlhadi-bot.github.io/shams-apps/links/
 
+- **ياسمين — الإملاء والفرنسية (8 نماذج: وضع تعلّم مع شرح صوتي لكل خطأ وامتحان من 10)**: https://khadijaabdlhadi-bot.github.io/shams-apps/yasmin-imla/
 - **زهرة الياسمين — امتحان الأفعال (تصنيف الأفعال، تصريف رسم، الفاعل، وكان وأخواتها: وضع لعب بالنجوم وامتحان من 10 مع شرح صوتي)**: https://khadijaabdlhadi-bot.github.io/shams-apps/yasmin-exam/
 - **Benny and the Lost Days — قصة أيام الأسبوع بالإنجليزي (عرض تلقائي للبروجيكتور ولمس للسبورة الذكية + كروت للطباعة)**: https://khadijaabdlhadi-bot.github.io/shams-apps/benny-days/
 - **رحلة أشعّة الشمس — لعبة المراجعة السينمائية (5 حرّاس عمالقة، راوٍ وفيديوهات واهتزازات، 12 صفاً من الابتدائي إلى الثانوي وكل المواد، تحدّي من 2 إلى 6 أصدقاء عن بُعد، مسابقة 4 فرق للفصل، ونهاية ملحمية بطلها شعار المدرسة)**: https://khadijaabdlhadi-bot.github.io/shams-apps/rihlat-al-shams/
